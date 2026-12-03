@@ -19,11 +19,12 @@
     "CIRISISA", "CIRIS Instruction Set Architecture", "CEWPOS",
     "Attestation Calculus", "holon-draw", "CIRIS Specification Document",
     "CSD", "CIRISClient", "CIRISGrace", "CIRIS Web4", "CIRISOssicle", "CIRISArray",
-    "CIRISDepot", "CIRISProxy", "IETF", "SCITT", "self-organizing software",
+    "CIRISDepot", "CIRISProxy", "IETF", "SCITT", "CEWP", "Holon declaration",
+    "holon:claim", "Corridor Dynamics", "coherence-ratchet", "pre-registration", "self-organizing software",
     "alignment", "ethics", "AI safety"
   ],
   "datePublished": "2026-05-06",
-  "dateModified": "2026-11-19",
+  "dateModified": "2026-12-03",
   "isAccessibleForFree": true,
   "creativeWorkStatus": "Published"
 }
@@ -89,6 +90,11 @@ On **2026-02-18** the document was renamed from *CIRIS Covenant* to **CIRIS Acco
 | [CIRISDepot](docs/depot.md) | 2026-08-13 | [`CIRISDepot@1f99381`](https://github.com/CIRISAI/CIRISDepot/commit/1f99381) |
 | [IETF draft-moore-scitt-ciris-ceg](docs/ietf-ceg.md) | 2026-10-23 | [IETF Datatracker, -00](https://datatracker.ietf.org/doc/draft-moore-scitt-ciris-ceg/00/) |
 | [CIRIS Web4 Constitutional Mesh (white paper)](docs/web4.md) | 2026-11-17 | `scitt@ietf.org`; [`CIRISConstitution@877ebe5`](https://github.com/CIRISAI/CIRISConstitution/tree/877ebe58b83671745a3294197cb1c08e94bed2ab/web4) |
+| [CEWP: CIRIS Epistemic Web Platform](docs/cewp.md) | 2026-05-29 | [`CEWP@608dcdf`](https://github.com/CIRISAI/CEWP/commit/608dcdf) |
+| [Corridor Dynamics and the coherence-ratchet programme](docs/corridor-dynamics.md) | 2026-05-20 | [`coherence-ratchet@fd49fea`](https://github.com/CIRISAI/coherence-ratchet/commit/fd49fea); [10.5281/zenodo.20300774](https://doi.org/10.5281/zenodo.20300774) |
+| [Registered predictions of 2026-07-11](docs/registered-predictions.md) | 2026-07-12 | [10.5281/zenodo.21316928](https://doi.org/10.5281/zenodo.21316928) |
+| [Holon declaration and `holon:claim`](docs/holon-declaration.md) | 2026-11-23 | [`CIRISHolon@cb68e848`](https://github.com/CIRISAI/CIRISHolon/commit/cb68e848) |
+| [IETF draft-moore-scitt-ciris-trace and -trace-context](docs/ietf-trace.md) | 2026-11-20 | [IETF Datatracker, -00](https://datatracker.ietf.org/doc/draft-moore-scitt-ciris-trace/) |
 | [CIRISISA: CIRIS Instruction Set Architecture](docs/isa.md) | this record (name and nature only) | derived from the CIRIS Kernel; public precursors CEWPOS (2026-06-27) and the specification-and-test language (2025-05-31) |
 
 ## Foundations, 2026
@@ -106,12 +112,14 @@ The canonical references are:
 
 - **Software (initial)**: CIRIS AI. *CIRISAgent: open source ethical AI framework for accountable autonomy*. Zenodo (2025-09-24). DOI: [10.5281/zenodo.17195221](https://doi.org/10.5281/zenodo.17195221).
 - **Software (updated)**: DOI: [10.5281/zenodo.18137161](https://doi.org/10.5281/zenodo.18137161) (2026-01-02).
-- **Coherence Collapse Analysis**: *Coherence Collapse Analysis: A Universal Failure Mode in Complex Coordinating Systems*. Zenodo (2026-01-11). DOI: [10.5281/zenodo.18217688](https://doi.org/10.5281/zenodo.18217688).
+- **Coherence Collapse Analysis**: *Coherence Collapse Analysis: A Universal Failure Mode in Complex Coordinating Systems*. Zenodo. Cite version 5 (2026-08-01), DOI: [10.5281/zenodo.21730551](https://doi.org/10.5281/zenodo.21730551), which corrects eighteen defects in version 3 and withdraws its empirical validations. Version 3 (2026-01-11), DOI: [10.5281/zenodo.18217688](https://doi.org/10.5281/zenodo.18217688), stays on the record as first published.
 - **Constrained Reasoning Chains**: *Constrained Reasoning Chains: An Empirical Telemetry Study of LLM Alignment*. Zenodo (2026-04-28). DOI: [10.5281/zenodo.19839280](https://doi.org/10.5281/zenodo.19839280).
+- **Corridor Dynamics**: *Corridor Dynamics in Coordinated Systems*. Zenodo (2026-05-20). DOI: [10.5281/zenodo.20300774](https://doi.org/10.5281/zenodo.20300774).
+- **Registered predictions**: *coherence-ratchet: pre-registered predictions, frozen 2026-07-11*. Zenodo (2026-07-12). DOI: [10.5281/zenodo.21316928](https://doi.org/10.5281/zenodo.21316928).
 - **Covenant text**: [`ciris_covenant.txt`](https://github.com/CIRISAI/CIRIS-Covenant.github.io/blob/main/public/ciris_covenant.txt).
 - **Accord text**: [`ciris_accord.txt`](https://ciris.ai/ciris_accord.txt) on the canonical site.
 
-For per-term provenance, see the term's file under [`docs/`](docs/).
+For per-term provenance, see the term's file under [`docs/`](docs/). For the same record told in order, as a history with its corrections and withdrawn claims in line, see [`CIRISHolon/docs/history/LINEAGE.md`](https://github.com/CIRISAI/CIRISHolon/blob/main/docs/history/LINEAGE.md).
 
 ## Methodology
 

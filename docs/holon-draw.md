@@ -34,6 +34,7 @@ It is hosted in two ways: as a canvas inside a client, or as the whole screen, a
 
 - 2026-11-15: the CEWP twin's street-leaf builder was re-implemented on this side of the seam. On 2,000 synthetic leaves it matched the twin byte for byte, with 0 of 27,090,780 floats differing, and ran 6.8× faster in WebAssembly. These are synthetic buffers, not the twin's real leaves.
 - 2026-11-15: `holon-draw-ladder` became the scale-ladder adapter the CEWP twin calls.
+- 2026-11-29: the game engine was removed and all 3D rendering unified on holon-draw ([`02563580`](https://github.com/CIRISAI/CIRISHolon/commit/02563580)).
 
 ## Scope of priority claim
 

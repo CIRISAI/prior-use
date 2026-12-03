@@ -1,11 +1,11 @@
 {
   "$schema": "./_schema/prior-use.schema.json",
   "name": "CIRIS Terminology — Prior-Use Record",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "publisher": "CIRIS AI",
   "publisher_url": "https://ciris.ai",
   "license": "CC0-1.0",
-  "last_updated": "2026-11-19",
+  "last_updated": "2026-12-03",
   "earliest_public_artifact": {
     "name": "CIRIS Covenant",
     "document_issued": "2025-04-16",
@@ -239,7 +239,8 @@
       },
       "scope_claimed": "the expansion as compound and the CIRIS-specific acronym usage",
       "scope_note": "The bare word 'ratchet' is general English. CIRIS RATCHET is a backronym for a specific reference architecture; CIRIS holds priority on this expansion and on its acronymic use within the CIRIS framework.",
-      "doc": "docs/ratchet.md"
+      "doc": "docs/ratchet.md",
+      "subsequent_uses": []
     },
     {
       "term": "CIRIS Federation",
@@ -479,6 +480,21 @@
           "date": "2026-11-15",
           "source": "https://github.com/CIRISAI/CIRISHolon/blob/main/OBJECT.md",
           "note": "Correction: the selector is the consumer of the view"
+        },
+        {
+          "date": "2026-11-23",
+          "source": "https://github.com/CIRISAI/CIRISHolon/commit/cb68e848",
+          "note": "The Holon declaration: a format and compiler for stating a certified view"
+        },
+        {
+          "date": "2026-11-30",
+          "source": "https://github.com/CIRISAI/CIRISHolon/commit/f9997702",
+          "note": "FRAME.md: the frame, a proposal about the world stated as a wager, followed the same day by PREDICTIONS.md (59df6240)"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "https://github.com/CIRISAI/CIRISHolon/commit/6f8bc6a6",
+          "note": "'The physics is the graphics': one hand-written WebAssembly kernel whose simulation state is the draw list, refereed bit for bit (SCAFFOLD.md; kernel contract at 96fe3b15)"
         }
       ]
     },
@@ -548,6 +564,11 @@
           "date": "2026-11-15",
           "source": "https://github.com/CIRISAI/CIRISHolon/blob/main/INTERFACE.md",
           "note": "Seam contract: a drawn scene is a view of a list; two host profiles (canvas in a client; whole screen, CEWPOS)"
+        },
+        {
+          "date": "2026-11-29",
+          "source": "https://github.com/CIRISAI/CIRISHolon/commit/02563580",
+          "note": "The game engine is removed; all 3D rendering is on holon-draw"
         }
       ],
       "scope_claimed": "the name 'holon-draw' and its rule that a drawn scene is a view of a list, applying the holon's closed-versus-carried distinction to the screen",
@@ -707,6 +728,16 @@
           "date": "2026-11-17",
           "source": "https://datatracker.ietf.org/doc/draft-moore-scitt-ciris-ceg/",
           "note": "Review requested on scitt@ietf.org with the CIRIS Web4 white paper attached"
+        },
+        {
+          "date": "2026-11-20",
+          "source": "https://datatracker.ietf.org/doc/draft-moore-scitt-ciris-trace/",
+          "note": "Companion drafts -trace and -trace-context posted"
+        },
+        {
+          "date": "2026-11-25",
+          "source": "https://datatracker.ietf.org/doc/draft-moore-scitt-ciris-ceg/04/",
+          "note": "-04 posted"
         }
       ],
       "scope_claimed": "the CIRIS Epistemic Grammar as specified to the IETF: signed attestation rows of five types, composite post-quantum signatures, and named refusals, in relation to SCITT",
@@ -737,6 +768,126 @@
       "scope_claimed": "the compound 'CIRIS Web4' and the title 'CIRIS Web4 Constitutional Mesh', naming the CIRIS white paper and the constitutional governance of a decentralized mesh it describes",
       "scope_note": "'Web4'/'Web 4.0' have other uses (European Commission 2023; draft-reilly-web4 and draft-jacobs-web4-* IETF drafts, 2026), which CIRIS Web4 does not build on. CIRIS claims only the compound.",
       "doc": "docs/web4.md"
+    },
+    {
+      "term": "CEWP",
+      "expansion": "CIRIS Epistemic Web Platform",
+      "category": "system",
+      "earliest_known_public_use": "2026-05-29",
+      "earliest_source": {
+        "type": "git-commit",
+        "repo": "CIRISAI/CEWP",
+        "commit": "608dcdf",
+        "url": "https://github.com/CIRISAI/CEWP/commit/608dcdf",
+        "note": "Initial commit — CEWP repo"
+      },
+      "subsequent_uses": [
+        {
+          "date": "2026-06-27",
+          "source": "https://github.com/CIRISAI/CEWPOS/commit/7778729",
+          "note": "CEWPOS, the operating system layer"
+        }
+      ],
+      "scope_claimed": "the name 'CEWP' and its expansion 'CIRIS Epistemic Web Platform' for the CIRIS platform",
+      "scope_note": "Decentralised web platforms and federated networks are prior art. CIRIS claims only the name and its expansion.",
+      "doc": "docs/cewp.md"
+    },
+    {
+      "term": "Holon declaration",
+      "category": "protocol",
+      "earliest_known_public_use": "2026-11-23",
+      "earliest_source": {
+        "type": "git-commit",
+        "repo": "CIRISAI/CIRISHolon",
+        "commit": "cb68e848",
+        "url": "https://github.com/CIRISAI/CIRISHolon/commit/cb68e848",
+        "note": "standard: the holon declaration, version 0 of a draft (NOT FROZEN)"
+      },
+      "subsequent_uses": [
+        {
+          "date": "2026-11-23",
+          "source": "https://github.com/CIRISAI/CIRISConstitution/commit/d238597e",
+          "note": "holon:claim registered as a claim family"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "https://github.com/CIRISAI/CIRISHolon/commit/acb2d8d8",
+          "note": "draft-moore-ciris-holon-decl-00 source committed; not posted to the IETF Datatracker as of 2026-12-03"
+        }
+      ],
+      "scope_claimed": "the names 'holon declaration', 'ciris/holon-decl' and 'holon:claim', and the format: one declaration per certified view, closed vocabularies, and a compiler that answers admitted, waiting or refused with named reasons",
+      "scope_note": "Schema-validated declarations and compilers that refuse with reasons are standard. The format is version 0 of a draft and is not frozen. Not an IETF standard.",
+      "derived_from": "CIRISHolon",
+      "doc": "docs/holon-declaration.md"
+    },
+    {
+      "term": "draft-moore-scitt-ciris-trace",
+      "category": "protocol",
+      "earliest_known_public_use": "2026-11-20",
+      "earliest_source": {
+        "type": "website",
+        "url": "https://datatracker.ietf.org/doc/draft-moore-scitt-ciris-trace/",
+        "note": "-00 posted on the IETF Datatracker, with its companion draft-moore-scitt-ciris-trace-context-00"
+      },
+      "subsequent_uses": [
+        {
+          "date": "2026-11-20",
+          "source": "https://datatracker.ietf.org/doc/draft-moore-scitt-ciris-trace-context/",
+          "note": "Companion draft: Context Manifests for the CIRIS Agent Trace"
+        }
+      ],
+      "scope_claimed": "the CIRIS agent reasoning trace and its context manifest as specified to the IETF: a signed, six-part record of one agent decision and the provenance of the prompt context it was made in",
+      "scope_note": "Signed logs, JCS, Ed25519, COSE and SCITT are prior art and IETF work. Individual submissions, not standards or working-group documents. The trace itself dates from 2025-12-30 (CIRISAgent@327f00167).",
+      "doc": "docs/ietf-trace.md"
+    },
+    {
+      "term": "Corridor Dynamics",
+      "category": "concept",
+      "earliest_known_public_use": "2026-05-20",
+      "earliest_source": {
+        "type": "git-commit",
+        "repo": "CIRISAI/coherence-ratchet",
+        "commit": "fd49fea",
+        "url": "https://github.com/CIRISAI/coherence-ratchet/commit/fd49fea",
+        "note": "Corridor Dynamics in Coordinated Systems — integration paper and formal lake"
+      },
+      "subsequent_uses": [
+        {
+          "date": "2026-05-20",
+          "source": "https://doi.org/10.5281/zenodo.20300774",
+          "note": "Zenodo deposit of the paper"
+        },
+        {
+          "date": "2026-08-01",
+          "source": "https://doi.org/10.5281/zenodo.21730551",
+          "note": "Coherence Collapse Analysis v5: eighteen defects corrected, empirical validations withdrawn"
+        }
+      ],
+      "scope_claimed": "the compound 'Corridor Dynamics' as the title and subject of the CIRIS integration paper, and the repository name 'coherence-ratchet' for its research programme",
+      "scope_note": "The effective number of correlated constraints is the Kish design effect; -ln det C is a standard quantity. This entry records first use of a name and makes no claim that the results stand: several were corrected or withdrawn by the programme itself.",
+      "derived_from": "Coherence Ratchet",
+      "doc": "docs/corridor-dynamics.md"
+    },
+    {
+      "term": "coherence-ratchet registered predictions",
+      "category": "document",
+      "earliest_known_public_use": "2026-07-12",
+      "earliest_source": {
+        "type": "zenodo-doi",
+        "doi": "10.5281/zenodo.21316928",
+        "url": "https://doi.org/10.5281/zenodo.21316928",
+        "note": "coherence-ratchet: pre-registered predictions, frozen 2026-07-11"
+      },
+      "subsequent_uses": [
+        {
+          "date": "2026-11-30",
+          "source": "https://github.com/CIRISAI/CIRISHolon/commit/59df6240",
+          "note": "CIRISHolon's PREDICTIONS.md states w = -1; the two positions disagree and the same data release decides"
+        }
+      ],
+      "scope_claimed": "the deposit itself: nine predictions frozen on 2026-07-11, each with its kill condition and deciding referee, published before the data that decides them",
+      "scope_note": "Pre-registration is standard practice. A prediction is not a result; as of 2026-12-03 the predictions decided by observation are undecided.",
+      "doc": "docs/registered-predictions.md"
     }
   ],
   "canonical_publications": [
@@ -754,6 +905,13 @@
       "note": "Republication / updated version"
     },
     {
+      "doi": "10.5281/zenodo.18142668",
+      "title": "Coherence Collapse Analysis: A Universal Failure Mode in Complex Coordinating Systems",
+      "publication_date": "2026-01-04",
+      "url": "https://doi.org/10.5281/zenodo.18142668",
+      "note": "First version; superseded"
+    },
+    {
       "doi": "10.5281/zenodo.18217688",
       "title": "Coherence Collapse Analysis: A Universal Failure Mode in Complex Coordinating Systems",
       "publication_date": "2026-01-11",
@@ -764,25 +922,127 @@
       "title": "Constrained Reasoning Chains: An Empirical Telemetry Study of LLM Alignment",
       "publication_date": "2026-04-28",
       "url": "https://doi.org/10.5281/zenodo.19839280"
+    },
+    {
+      "doi": "10.5281/zenodo.20300774",
+      "title": "Corridor Dynamics in Coordinated Systems",
+      "publication_date": "2026-05-20",
+      "url": "https://doi.org/10.5281/zenodo.20300774"
+    },
+    {
+      "doi": "10.5281/zenodo.21316928",
+      "title": "coherence-ratchet: pre-registered predictions, frozen 2026-07-11",
+      "publication_date": "2026-07-12",
+      "url": "https://doi.org/10.5281/zenodo.21316928"
+    },
+    {
+      "doi": "10.5281/zenodo.21730551",
+      "title": "Coherence Collapse Analysis: A Universal Failure Mode in Complex Coordinating Systems",
+      "publication_date": "2026-08-01",
+      "url": "https://doi.org/10.5281/zenodo.21730551",
+      "note": "Version 5: corrects eighteen defects in version 3 and withdraws its empirical validations. Cite this version."
     }
   ],
   "canonical_repositories": [
-    { "name": "CIRIS-Covenant.github.io", "created": "2025-04-21", "first_content_commit": "2025-04-21T08:52:08+02:00", "url": "https://github.com/CIRISAI/CIRIS-Covenant.github.io" },
-    { "name": "CIRISAgent", "created": "2025-04-20", "first_content_commit": "2025-04-22T06:07:07Z", "url": "https://github.com/CIRISAI/CIRISAgent" },
-    { "name": "legal", "created": "2025-04-28", "url": "https://github.com/CIRISAI/legal" },
-    { "name": "CIRISNode", "created": "2025-04-30", "url": "https://github.com/CIRISAI/CIRISNode" },
-    { "name": "ciris-website", "created": "2025-06-02", "url": "https://github.com/CIRISAI/ciris-website" },
-    { "name": "CIRISLens", "created": "2025-08-17", "url": "https://github.com/CIRISAI/CIRISLens" },
-    { "name": "RATCHET", "created": "2026-01-03", "url": "https://github.com/CIRISAI/RATCHET" },
-    { "name": "CIRISRegistry", "created": "2026-01-26", "url": "https://github.com/CIRISAI/CIRISRegistry" },
-    { "name": "CIRISVerify", "created": "2026-01-27", "url": "https://github.com/CIRISAI/CIRISVerify" },
-    { "name": "CIRISPersist", "created": "2026-05-01", "url": "https://github.com/CIRISAI/CIRISPersist" },
-    { "name": "CIRISConstitution", "created": "2026-07-01", "url": "https://github.com/CIRISAI/CIRISConstitution" },
-    { "name": "CEWPOS", "created": "2026-06-28", "first_content_commit": "2026-06-27T20:36:59-05:00", "url": "https://github.com/CIRISAI/CEWPOS" },
-    { "name": "CIRISClient", "created": "2026-08-16", "url": "https://github.com/CIRISAI/CIRISClient" },
-    { "name": "CIRISGrace", "created": "2026-08-16", "url": "https://github.com/CIRISAI/CIRISGrace" },
-    { "name": "CIRISOntology", "created": "2026-07-22", "url": "https://github.com/CIRISAI/CIRISOntology" },
-    { "name": "CIRISHolon", "created": "2026-08-27", "url": "https://github.com/CIRISAI/CIRISHolon" },
-    { "name": "CIRISKernel", "created": "2026-11-14", "url": "https://github.com/CIRISAI/CIRISKernel" }
+    {
+      "name": "CIRIS-Covenant.github.io",
+      "created": "2025-04-21",
+      "first_content_commit": "2025-04-21T08:52:08+02:00",
+      "url": "https://github.com/CIRISAI/CIRIS-Covenant.github.io"
+    },
+    {
+      "name": "CIRISAgent",
+      "created": "2025-04-20",
+      "first_content_commit": "2025-04-22T06:07:07Z",
+      "url": "https://github.com/CIRISAI/CIRISAgent"
+    },
+    {
+      "name": "legal",
+      "created": "2025-04-28",
+      "url": "https://github.com/CIRISAI/legal"
+    },
+    {
+      "name": "CIRISNode",
+      "created": "2025-04-30",
+      "url": "https://github.com/CIRISAI/CIRISNode"
+    },
+    {
+      "name": "ciris-website",
+      "created": "2025-06-02",
+      "url": "https://github.com/CIRISAI/ciris-website"
+    },
+    {
+      "name": "CIRISLens",
+      "created": "2025-08-17",
+      "url": "https://github.com/CIRISAI/CIRISLens"
+    },
+    {
+      "name": "RATCHET",
+      "created": "2026-01-03",
+      "url": "https://github.com/CIRISAI/RATCHET"
+    },
+    {
+      "name": "CIRISRegistry",
+      "created": "2026-01-26",
+      "url": "https://github.com/CIRISAI/CIRISRegistry"
+    },
+    {
+      "name": "CIRISVerify",
+      "created": "2026-01-27",
+      "url": "https://github.com/CIRISAI/CIRISVerify"
+    },
+    {
+      "name": "CIRISPersist",
+      "created": "2026-05-01",
+      "url": "https://github.com/CIRISAI/CIRISPersist"
+    },
+    {
+      "name": "CIRISConstitution",
+      "created": "2026-07-01",
+      "url": "https://github.com/CIRISAI/CIRISConstitution"
+    },
+    {
+      "name": "CEWPOS",
+      "created": "2026-06-28",
+      "first_content_commit": "2026-06-27T20:36:59-05:00",
+      "url": "https://github.com/CIRISAI/CEWPOS"
+    },
+    {
+      "name": "CIRISClient",
+      "created": "2026-08-16",
+      "url": "https://github.com/CIRISAI/CIRISClient"
+    },
+    {
+      "name": "CIRISGrace",
+      "created": "2026-08-16",
+      "url": "https://github.com/CIRISAI/CIRISGrace"
+    },
+    {
+      "name": "CIRISOntology",
+      "created": "2026-07-22",
+      "url": "https://github.com/CIRISAI/CIRISOntology"
+    },
+    {
+      "name": "CIRISHolon",
+      "created": "2026-08-27",
+      "url": "https://github.com/CIRISAI/CIRISHolon"
+    },
+    {
+      "name": "CIRISKernel",
+      "created": "2026-11-14",
+      "url": "https://github.com/CIRISAI/CIRISKernel"
+    },
+    {
+      "name": "coherence-ratchet",
+      "created": "2026-05-20",
+      "first_content_commit": "2026-05-20T09:51:19-05:00",
+      "url": "https://github.com/CIRISAI/coherence-ratchet"
+    },
+    {
+      "name": "CEWP",
+      "created": "2026-05-30",
+      "first_content_commit": "2026-05-29T19:16:41-05:00",
+      "url": "https://github.com/CIRISAI/CEWP"
+    }
   ]
 }

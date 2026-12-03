@@ -25,6 +25,8 @@ From the abstract:
 
 - 2026-11-17: [`-01`](https://datatracker.ietf.org/doc/draft-moore-scitt-ciris-ceg/01/) posted on the Datatracker (committed at [`90f3c31`](https://github.com/CIRISAI/CIRISConstitution/commit/90f3c31), merged to `main` at [`c2f4d7f`](https://github.com/CIRISAI/CIRISConstitution/commit/c2f4d7f)).
 - 2026-11-17: review requested on the `scitt@ietf.org` mailing list, with the [CIRIS Web4](web4.md) white paper attached.
+- 2026-11-20: the companion drafts [`-trace` and `-trace-context`](ietf-trace.md) posted.
+- 2026-11-25: [`-04`](https://datatracker.ietf.org/doc/draft-moore-scitt-ciris-ceg/04/) posted on the Datatracker, the latest posted version as of 2026-12-03.
 
 ## Scope of priority claim
 

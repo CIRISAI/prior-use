@@ -35,6 +35,9 @@ The object predates the name. All the commits below are on public `main` branche
 - 2026-09-25: tier versus sector, decided by the removability gate (`OBJECT.md` correction).
 - 2026-11: the scene certificate for generated content (`SceneCert.lean`).
 - 2026-11-15: the selector is the consumer of the view (`OBJECT.md` correction).
+- 2026-11-23: the [Holon declaration](holon-declaration.md), a format and compiler for stating a certified view ([`cb68e848`](https://github.com/CIRISAI/CIRISHolon/commit/cb68e848)).
+- 2026-11-30: `FRAME.md` ([`f9997702`](https://github.com/CIRISAI/CIRISHolon/commit/f9997702)) and `PREDICTIONS.md` ([`59df6240`](https://github.com/CIRISAI/CIRISHolon/commit/59df6240)): the frame, a proposal about the world stated as a wager with the measurements that would end it.
+- 2026-12-01: "the physics is the graphics" ([`6f8bc6a6`](https://github.com/CIRISAI/CIRISHolon/commit/6f8bc6a6)): one hand-written WebAssembly kernel whose simulation state is the draw list, refereed bit for bit by a Rust reference.
 
 ## Canonical definition (excerpt)
 
