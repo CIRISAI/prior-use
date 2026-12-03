@@ -56,6 +56,11 @@ jobs:
             "https://raw.githubusercontent.com/CIRISAI/prior-use/main/docs/proxy.md"
             "https://raw.githubusercontent.com/CIRISAI/prior-use/main/docs/web4.md"
             "https://raw.githubusercontent.com/CIRISAI/prior-use/main/docs/wise-authority.md"
+            "https://raw.githubusercontent.com/CIRISAI/prior-use/main/docs/cewp.md"
+            "https://raw.githubusercontent.com/CIRISAI/prior-use/main/docs/holon-declaration.md"
+            "https://raw.githubusercontent.com/CIRISAI/prior-use/main/docs/ietf-trace.md"
+            "https://raw.githubusercontent.com/CIRISAI/prior-use/main/docs/corridor-dynamics.md"
+            "https://raw.githubusercontent.com/CIRISAI/prior-use/main/docs/registered-predictions.md"
           )
           for url in "${urls[@]}"; do
             echo "Submitting: $url"
